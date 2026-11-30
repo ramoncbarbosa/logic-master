@@ -24,7 +24,7 @@ A plataforma inteira, incluindo o conteúdo dos quizzes, está em português, in
 
 O professor entra numa área própria, com login, onde pode:
 
-- criar e editar quizzes (enunciado, alternativas, imagem, código, vídeo e explicação), com a tradução de cada questão para os outros idiomas;
+- criar e editar quizzes (enunciado, alternativas, imagem, código e explicação), com a tradução de cada questão para os outros idiomas;
 - importar e exportar quizzes em JSON, para levar o conteúdo de uma instalação para outra;
 - acompanhar as avaliações voluntárias de usabilidade (SUS), com média, mediana, distribuição das notas e exportação em CSV, sem dados de identificação dos estudantes.
 
