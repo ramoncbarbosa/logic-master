@@ -23,7 +23,7 @@ The whole platform, including the quiz content, is available in Portuguese, Engl
 
 Teachers have their own area, with login, where they can:
 
-- create and edit quizzes (prompt, options, image, code, video and explanation), with the translation of each question into the other languages;
+- create and edit quizzes (prompt, options, image, code and explanation), with the translation of each question into the other languages;
 - import and export quizzes as JSON, to move content from one installation to another;
 - consult voluntary usability evaluations (SUS), with mean, median, score distribution and CSV export, without student identification data.
 
