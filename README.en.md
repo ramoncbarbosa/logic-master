@@ -6,7 +6,7 @@ A quiz for practicing computational logic: propositions, truth tables, flowchart
 
 **Try it:** https://logic-master-web.ramon-cs-barbosa.workers.dev
 
-I built Logic Master as a Digital Educational Resource for the course Special Topics: Computing Education (UFPA, 2026.2).
+I built Logic Master as a Digital Educational Resource for the course Special Topics: Computing Education.
 The idea is simple: let students practice computational logic through quizzes.
 
 ## How it works for students
