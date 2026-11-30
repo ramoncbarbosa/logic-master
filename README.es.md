@@ -6,7 +6,7 @@ Un quiz para practicar lógica computacional: proposiciones, tablas de verdad, d
 
 **Pruébalo:** https://logic-master-web.ramon-cs-barbosa.workers.dev
 
-Creé Logic Master como Recurso Educativo Digital para la asignatura Tópicos Especiales: Educación en Computación (UFPA, 2026.2).
+Creé Logic Master como Recurso Educativo Digital para la asignatura Tópicos Especiales: Educación en Computación.
 La idea es simple: que los estudiantes practiquen lógica computacional por medio de quizzes.
 
 ## Cómo funciona para quien estudia
@@ -23,7 +23,7 @@ Toda la plataforma, incluido el contenido de los quizzes, está en portugués, i
 
 El docente tiene un área propia, con inicio de sesión, donde puede:
 
-- crear y editar quizzes (enunciado, opciones, imagen, código, video y explicación), con la traducción de cada pregunta a los demás idiomas;
+- crear y editar quizzes (enunciado, opciones, imagen, código y explicación), con la traducción de cada pregunta a los demás idiomas;
 - importar y exportar quizzes en JSON, para llevar el contenido de una instalación a otra;
 - consultar las evaluaciones voluntarias de usabilidad (SUS), con media, mediana, distribución de notas y exportación CSV, sin identificación de estudiantes.
 
