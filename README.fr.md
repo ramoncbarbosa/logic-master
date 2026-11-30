@@ -6,7 +6,7 @@ Un quiz pour s’entraîner à la logique informatique : propositions, tables de
 
 **Essayez-le :** https://logic-master-web.ramon-cs-barbosa.workers.dev
 
-J’ai créé Logic Master comme Ressource Éducative Numérique pour le cours Sujets spéciaux : Enseignement de l’informatique (UFPA, 2026.2).
+J’ai créé Logic Master comme Ressource Éducative Numérique pour le cours Sujets spéciaux : Enseignement de l’informatique.
 L’idée est simple : permettre aux élèves de s’entraîner à la logique informatique grâce à des quiz.
 
 ## Comment ça marche pour les élèves
@@ -23,7 +23,7 @@ Toute la plateforme, y compris le contenu des quiz, est disponible en portugais,
 
 L’enseignant dispose de son propre espace, avec connexion, où il peut :
 
-- créer et modifier des quiz (énoncé, réponses, image, code, vidéo et explication), avec la traduction de chaque question dans les autres langues ;
+- créer et modifier des quiz (énoncé, réponses, image, code et explication), avec la traduction de chaque question dans les autres langues ;
 - importer et exporter des quiz en JSON, pour transférer le contenu d’une installation à une autre ;
 - consulter les évaluations volontaires d’utilisabilité (SUS), avec moyenne, médiane, distribution des scores et export CSV, sans identification des élèves.
 
