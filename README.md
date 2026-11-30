@@ -6,7 +6,7 @@ Um quiz para treinar lógica computacional: proposições, tabelas-verdade, flux
 
 **Acesse:** https://logic-master-web.ramon-cs-barbosa.workers.dev
 
-Criei o Logic Master como Recurso Educacional Digital para a disciplina de Tópicos Especiais: Educação em Computação (UFPA, 2026.2). 
+Criei o Logic Master como Recurso Educacional Digital para a disciplina de Tópicos Especiais: Educação em Computação. 
 A ideia é simples: permitir que os alunos pratiquem lógica computacional por meio de quizzes.
 
 ## Como funciona para quem estuda
